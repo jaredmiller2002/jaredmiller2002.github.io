@@ -7,4 +7,4 @@ venue: "University of Wisconsin-Madison, Department of Economics"
 date: 2026-09-01
 location: "Madison, WI"
 ---
-Upcoming — Fall 2026.
+Fall 2026.
