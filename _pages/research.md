@@ -6,7 +6,7 @@ permalink: /research/
 Working Papers
 -------------------
 **Teens' Leisure Demand: Explaining Shifts during the Smartphone Era**
-[Slides](/files/Teen_Leisure_Slides.pdf) — draft in progress
+[Draft](/files/jared_miller_field_paper.pdf)
 
 Replication Projects
 -------------------
